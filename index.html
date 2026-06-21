@@ -95,6 +95,44 @@
         }
     </script>
 <style>
+            .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-hover-socials {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease-in-out;
+            pointer-events: none;
+        }
+        .side-nav-group:hover .nav-hover-socials {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+        .glass-card {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(233, 195, 73, 0.1);
+        }
+        .menu-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, rgba(233, 195, 73, 0.3), transparent);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #444937;
+        }
+        [data-tab-content] {
+            display: none;
+        }
+        [data-tab-content].active {
+            display: block;
+        }
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
@@ -140,14 +178,27 @@
 <body class="bg-background text-on-background font-body-md selection:bg-primary/30">
 <!-- Side Navigation Shell -->
 <nav class="side-nav-group h-screen w-20 transition-all duration-500 ease-in-out fixed left-0 top-0 z-50 border-tertiary/20 flex flex-col py-gutter px-4 justify-center"><div class="flex flex-col items-center gap-8">
-<a href="#" class="text-on-surface-variant hover:text-primary transition-colors">
-<span class="material-symbols-outlined text-2xl">facebook</span>
+<a href="https://www.facebook.com/p/Perch%C3%A9-no-Kalisz-61588589395872/" target="_blank">
+<span class="material-symbols-outlined text-2xl"><?xml version="1.0" encoding="utf-8"?>
+<!-- License: MIT. Made by Kenan Gundogan: https://github.com/kenangundogan/fontisto -->
+<svg fill="#dfc0b8" width="35px" height="35px" viewBox="-6 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12.462.173v3.808h-2.265c-.079-.011-.171-.017-.264-.017-.542 0-1.036.203-1.411.538l.002-.002c-.275.384-.439.863-.439 1.381 0 .062.002.124.007.185v-.008 2.726h4.229l-.56 4.27h-3.663v10.946h-4.417v-10.947h-3.68v-4.269h3.68v-3.145c-.007-.102-.011-.222-.011-.342 0-1.478.575-2.822 1.513-3.82l-.003.003c.972-.92 2.288-1.485 3.735-1.485.09 0 .18.002.27.007h-.013c.118-.002.256-.003.395-.003 1.02 0 2.025.064 3.011.188l-.117-.012z"/></svg></span>
 </a>
-<a href="#" class="text-on-surface-variant hover:text-primary transition-colors">
-<span class="material-symbols-outlined text-2xl">share</span>
+<a href="https://www.instagram.com/percheno.kalisz/" target="_blank" >
+<span class="material-symbols-outlined text-2xl"><?xml version="1.0" encoding="utf-8"?>
+<!-- License: Apache. Made by Iconscout: https://github.com/Iconscout/unicons -->
+<svg fill="#dfc0b8" width="35px" height="35px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1"><path d="M17.34,5.46h0a1.2,1.2,0,1,0,1.2,1.2A1.2,1.2,0,0,0,17.34,5.46Zm4.6,2.42a7.59,7.59,0,0,0-.46-2.43,4.94,4.94,0,0,0-1.16-1.77,4.7,4.7,0,0,0-1.77-1.15,7.3,7.3,0,0,0-2.43-.47C15.06,2,14.72,2,12,2s-3.06,0-4.12.06a7.3,7.3,0,0,0-2.43.47A4.78,4.78,0,0,0,3.68,3.68,4.7,4.7,0,0,0,2.53,5.45a7.3,7.3,0,0,0-.47,2.43C2,8.94,2,9.28,2,12s0,3.06.06,4.12a7.3,7.3,0,0,0,.47,2.43,4.7,4.7,0,0,0,1.15,1.77,4.78,4.78,0,0,0,1.77,1.15,7.3,7.3,0,0,0,2.43.47C8.94,22,9.28,22,12,22s3.06,0,4.12-.06a7.3,7.3,0,0,0,2.43-.47,4.7,4.7,0,0,0,1.77-1.15,4.85,4.85,0,0,0,1.16-1.77,7.59,7.59,0,0,0,.46-2.43c0-1.06.06-1.4.06-4.12S22,8.94,21.94,7.88ZM20.14,16a5.61,5.61,0,0,1-.34,1.86,3.06,3.06,0,0,1-.75,1.15,3.19,3.19,0,0,1-1.15.75,5.61,5.61,0,0,1-1.86.34c-1,.05-1.37.06-4,.06s-3,0-4-.06A5.73,5.73,0,0,1,6.1,19.8,3.27,3.27,0,0,1,5,19.05a3,3,0,0,1-.74-1.15A5.54,5.54,0,0,1,3.86,16c0-1-.06-1.37-.06-4s0-3,.06-4A5.54,5.54,0,0,1,4.21,6.1,3,3,0,0,1,5,5,3.14,3.14,0,0,1,6.1,4.2,5.73,5.73,0,0,1,8,3.86c1,0,1.37-.06,4-.06s3,0,4,.06a5.61,5.61,0,0,1,1.86.34A3.06,3.06,0,0,1,19.05,5,3.06,3.06,0,0,1,19.8,6.1,5.61,5.61,0,0,1,20.14,8c.05,1,.06,1.37.06,4S20.19,15,20.14,16ZM12,6.87A5.13,5.13,0,1,0,17.14,12,5.12,5.12,0,0,0,12,6.87Zm0,8.46A3.33,3.33,0,1,1,15.33,12,3.33,3.33,0,0,1,12,15.33Z"/></svg></span>
 </a>
-<a href="#location" class="text-on-surface-variant hover:text-primary transition-colors">
-<span class="material-symbols-outlined text-2xl">location_on</span>
+<a href="https://maps.app.goo.gl/aSdm5qRaxJ3UXVhg8" target="_blank" >
+<span class="material-symbols-outlined text-2xl"><?xml version="1.0" encoding="utf-8"?>
+<!-- License: PD. Made by Aleksey Popov: https://dribbble.com/AlekseyPopov -->
+<svg fill=
+  "#dfc0b8" width="35px" height="35px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" d="M12.6577283,22.7532553 L12,23.3275712 L11.3422717,22.7532553 C5.81130786,17.9237218 3,13.70676 3,10 C3,4.7506636 7.09705254,1 12,1 C16.9029475,1 21,4.7506636 21,10 C21,13.70676 18.1886921,17.9237218 12.6577283,22.7532553 Z M5,10 C5,12.8492324 7.30661202,16.4335466 12,20.6634039 C16.693388,16.4335466 19,12.8492324 19,10 C19,5.8966022 15.8358849,3 12,3 C8.16411512,3 5,5.8966022 5,10 Z M12,5 C14.7614237,5 17,7.23857625 17,10 C17,12.7614237 14.7614237,15 12,15 C9.23857625,15 7,12.7614237 7,10 C7,7.23857625 9.23857625,5 12,5 Z M12,7 C10.3431458,7 9,8.34314575 9,10 C9,11.6568542 10.3431458,13 12,13 C13.6568542,13 15,11.6568542 15,10 C15,8.34314575 13.6568542,7 12,7 Z"/>
+</svg></span>
+</a>
+<a href="https://www.tiktok.com/@perche.no.pizza" target="_blank">
+<span><svg width="35px" height="35px" fill="#dfc0b8" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg"><title>TikTok icon</title><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+</span>
 </a>
 </div></nav>
 <!-- Main Content Canvas -->
@@ -171,13 +222,12 @@
                     Tradycyjna receptura, serce z Neapolu i spokój kaliskiego ogrodu. Odkryj smak prawdziwej pizzy wypiekanej w piecu opalanym drewnem.
                 </p>
 <div class="flex flex-col md:flex-row items-center justify-center gap-6">
-<a class="px-12 py-4 bg-primary-container text-on-primary-container font-label-caps hover:bg-primary transition-all duration-300 rounded-sm" href="#menu">ZOBACZ MENU</a>
-
+<button class="px-12 py-4 bg-primary-container  font-label-caps hover:bg-primary transition-all duration-300 rounded-full text-"><a href="#menu">ZOBACZ MENU</a></button>
 </div>
 </div>
 <!-- Scroll Indicator -->
 <div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce transition-all duration-1000 animate-fade-in-up hover:scale-105 hover:opacity-100" style="opacity: 0;">
-<span class="font-label-caps text-[10px] text-on-surface-variant tracking-widest mb-2">SCROLL</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant tracking-widest mb-2"></span>
 <span class="material-symbols-outlined text-tertiary" data-icon="expand_more">expand_more</span>
 </div>
 </section>
@@ -196,10 +246,11 @@
 <span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
 <div>
 <p class="text-on-surface font-body-md font-bold">Kalisz, Polska</p>
-<p class="text-on-surface-variant text-sm">ul. Główna 12, 62-800 Kalisz</p>
+<p class="text-on-surface-variant text-sm"><a href="https://maps.app.goo.gl/aSdm5qRaxJ3UXVhg8" target="_blank">ul. Ostrowska 53b, 62-800 Kalisz</a></p>
 </div>
 </div>
 </div>
+
 <!-- Subtle Glow Map Background -->
 <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/5 rounded-full blur-[100px]"></div>
 </div>
@@ -210,117 +261,245 @@
 <h3 class="font-headline-lg text-on-surface mb-8">Zapraszamy</h3>
 <ul class="space-y-4">
 <li class="flex justify-between border-b border-tertiary/10 pb-2">
-<span class="text-on-surface-variant">Poniedziałek - Czwartek</span>
-<span class="text-primary font-bold">12:00 - 22:00</span>
+<span class="text-on-surface-variant">Poniedziałek - Wtorek</span>
+<span class="text-primary font-bold">Nieczynne</span>
+</li>
+<li class="flex justify-between border-b border-tertiary/10 pb-2">
+<span class="text-on-surface-variant">Środa - Czwartek</span>
+<span class="text-primary font-bold">12:00 - 20:00</span>
 </li>
 <li class="flex justify-between border-b border-tertiary/10 pb-2">
 <span class="text-on-surface-variant">Piątek - Sobota</span>
-<span class="text-primary font-bold">12:00 - 00:00</span>
+<span class="text-primary font-bold">12:00 - 22:00</span>
 </li>
 <li class="flex justify-between border-b border-tertiary/10 pb-2">
 <span class="text-on-surface-variant">Niedziela</span>
-<span class="text-primary font-bold">13:00 - 21:00</span>
+<span class="text-primary font-bold">12:00 - 21:00</span>
 </li>
 </ul>
-</div>
-<div class="mt-12 flex items-center gap-3">
-<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse shadow-[0_0_8px_rgba(233,195,73,0.8)]"></div>
-<p class="font-label-caps text-[11px] text-tertiary">STOLIKI DOSTĘPNE TERAZ</p>
 </div>
 </div>
 </div>
 </section>
 <!-- Menu Showcase -->
 <section class="py-32 px-margin-mobile md:px-margin-desktop" id="menu">
-<div class="max-w-container-max mx-auto transition-all duration-1000 animate-fade-in-up" style="opacity: 0;">
+<div class="max-w-container-max mx-auto transition-all duration-1000 animate-fade-in-up">
 <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
 <div class="max-w-2xl">
 <span class="font-label-caps text-tertiary mb-4 block">IL NOSTRO MENU</span>
 <h2 class="font-display-lg text-[48px] text-on-surface">Karta Dań</h2>
-<p class="font-body-lg text-on-surface-variant mt-4">
-                            Używamy wyłącznie certyfikowanych składników: mąki typu 00, pomidorów San Marzano DOP oraz świeżej mozzarelli di bufala.
-                        </p>
+<p class="font-body-lg text-on-surface-variant mt-4">Autorskie kompozycje, włoskie składniki i ciasto przygotowywane na miejscu.
+Wszystkie pizze mają średnicę 30 cm.
+            </p>
 </div>
-<div class="flex gap-4">
-<button class="px-6 py-2 border-b-2 border-primary text-primary font-label-caps">PIZZA</button>
-<button class="px-6 py-2 border-b-2 border-transparent text-on-surface-variant font-label-caps hover:text-tertiary transition-colors">DRINKI</button>
+<div class="flex gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<button class="tab-btn px-6 py-2 border-b-2 border-primary text-primary font-label-caps whitespace-nowrap" data-tab="rosse" onclick="switchTab('rosse')">ROSSE</button>
+<button class="tab-btn px-6 py-2 border-b-2 border-transparent text-on-surface-variant font-label-caps hover:text-tertiary transition-colors whitespace-nowrap" data-tab="bianche" onclick="switchTab('bianche')">BIANCHE</button>
+<button class="tab-btn px-6 py-2 border-b-2 border-transparent text-on-surface-variant font-label-caps hover:text-tertiary transition-colors whitespace-nowrap" data-tab="drinki" onclick="switchTab('drinki')">NAPOJE &amp; DODATKI</button>
 </div>
 </div>
-<!-- Menu Grid -->
+<!-- Menu ROSSE Content -->
+<div class="active" data-tab-content="rosse">
+<div class="mb-10 flex items-center gap-4">
+<span class="font-label-caps text-tertiary text-sm">SOS POMIDOROWY</span>
+<div class="h-[1px] flex-grow bg-tertiary/20"></div>
+</div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-16">
-<!-- Pizza 1 -->
 <div class="group">
 <div class="flex justify-between items-baseline mb-2">
-<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Margherita DOP</h4>
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Margherita</h4>
 <div class="flex-grow mx-4 menu-divider"></div>
-<span class="text-tertiary font-bold">34 PLN</span>
+<span class="text-tertiary font-bold">28,-</span>
 </div>
-<p class="font-body-md text-on-surface-variant leading-relaxed">Pomidory San Marzano DOP, Mozzarella di Bufala, świeża bazylia, oliwa Extra Virgin.</p>
-<div class="mt-3 flex gap-2">
-<span class="px-2 py-0.5 bg-secondary-container/20 text-secondary text-[10px] font-label-caps rounded-full">VEGE</span>
-<span class="px-2 py-0.5 bg-secondary-container/20 text-secondary text-[10px] font-label-caps rounded-full">CLASSIC</span>
+<p class="font-body-md text-on-surface-variant">Mozzarella, bazylia, Grana Padano, oliwa.</p>
 </div>
-</div>
-<!-- Pizza 2 -->
 <div class="group">
 <div class="flex justify-between items-baseline mb-2">
-<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Diavola Moderna</h4>
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Cotto e Funghi</h4>
 <div class="flex-grow mx-4 menu-divider"></div>
-<span class="text-tertiary font-bold">39 PLN</span>
+<span class="text-tertiary font-bold">38,-</span>
 </div>
-<p class="font-body-md text-on-surface-variant leading-relaxed">Salami Ventricina, Nduja di Spilinga, czarne oliwki, konfitura z czerwonej cebuli.</p>
-<div class="mt-3 flex gap-2">
-<span class="px-2 py-0.5 bg-primary-container/10 text-primary-container text-[10px] font-label-caps rounded-full">SPICY</span>
+<p class="font-body-md text-on-surface-variant">Mozzarella, pieczarki, szynka gotowana.</p>
 </div>
-</div>
-<!-- Pizza 3 -->
 <div class="group">
 <div class="flex justify-between items-baseline mb-2">
-<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Tartufo Bianco</h4>
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Salame</h4>
 <div class="flex-grow mx-4 menu-divider"></div>
-<span class="text-tertiary font-bold">46 PLN</span>
+<span class="text-tertiary font-bold">38,-</span>
 </div>
-<p class="font-body-md text-on-surface-variant leading-relaxed">Krem z białych trufli, Mozzarella Fior di Latte, szynka parmeńska 24-miesięczna, rukola.</p>
-<div class="mt-3 flex gap-2">
-<span class="px-2 py-0.5 bg-tertiary/10 text-tertiary text-[10px] font-label-caps rounded-full">PREMIUM</span>
+<p class="font-body-md text-on-surface-variant">Mozzarella, salami łagodne.</p>
 </div>
-</div>
-<!-- Pizza 4 -->
 <div class="group">
 <div class="flex justify-between items-baseline mb-2">
-<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Pistacchio</h4>
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Piccante</h4>
 <div class="flex-grow mx-4 menu-divider"></div>
-<span class="text-tertiary font-bold">44 PLN</span>
+<span class="text-tertiary font-bold">42,-</span>
 </div>
-<p class="font-body-md text-on-surface-variant leading-relaxed">Pesto pistacjowe, Mortadella Bologna, kruszone pistacje, stracciatella di bufala.</p>
-<div class="mt-3 flex gap-2">
-<span class="px-2 py-0.5 bg-secondary-container/20 text-secondary text-[10px] font-label-caps rounded-full">CHEF'S CHOICE</span>
+<p class="font-body-md text-on-surface-variant">Mozzarella, cebula, salami pikantne, jalapeño.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Crudo</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">46,-</span>
+</div>
+<p class="font-body-md text-on-surface-variant">Mozzarella, szynka crudo, rukola, pomidorki, Grana Padano.</p>
 </div>
 </div>
-<!-- Pizza 5 -->
+</div>
+<!-- Menu BIANCHE Content -->
+<div data-tab-content="bianche">
+<div class="mb-10 flex items-center gap-4">
+<span class="font-label-caps text-tertiary text-sm">SOS ŚMIETANKOWY</span>
+<div class="h-[1px] flex-grow bg-tertiary/20"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-16">
 <div class="group">
 <div class="flex justify-between items-baseline mb-2">
 <h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Quattro Formaggi</h4>
 <div class="flex-grow mx-4 menu-divider"></div>
-<span class="text-tertiary font-bold">42 PLN</span>
+<span class="text-tertiary font-bold">44,-</span>
 </div>
-<p class="font-body-md text-on-surface-variant leading-relaxed">Gorgonzola Piccante, Pecorino Romano, Taleggio, Mozzarella, miód truflowy.</p>
+<p class="font-body-md text-on-surface-variant">Mozzarella, bazylia, taleggio, gorgonzola, Grana Padano.</p>
 </div>
-<!-- Pizza 6 -->
 <div class="group">
 <div class="flex justify-between items-baseline mb-2">
-<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Marinara Speciale</h4>
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Aglio Rosso</h4>
 <div class="flex-grow mx-4 menu-divider"></div>
-<span class="text-tertiary font-bold">32 PLN</span>
+<span class="text-tertiary font-bold">38,-</span>
 </div>
-<p class="font-body-md text-on-surface-variant leading-relaxed">Pomidory San Marzano, czosnek z Kalisza, oregano, anchois, kapary, oliwa czosnkowa.</p>
+<p class="font-body-md text-on-surface-variant">Mozzarella, bazylia, masło czosnkowe, suszone pomidory.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Salame e Spinaci</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">42,-</span>
+</div>
+<p class="font-body-md text-on-surface-variant">Mozzarella, szpinak, salami łagodne, czosnek.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Tartufo</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">46,-</span>
+</div>
+<p class="font-body-md text-on-surface-variant">Mozzarella, pasta truflowa, salami pikantne, rukola, suszone pomidory.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Carnivoro</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">48,-</span>
+</div>
+<p class="font-body-md text-on-surface-variant">Mozzarella, boczek, salami pikantne, cebula, taleggio, BBQ.</p>
+</div>
+</div>
+</div>
+<!-- Menu DRINKI Content -->
+<div data-tab-content="drinki">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-16">
+<!-- Napoje -->
+<div>
+<div class="mb-10 flex items-center gap-4">
+<span class="font-label-caps text-tertiary text-sm">NAPOJE</span>
+<div class="h-[1px] flex-grow bg-tertiary/20"></div>
+</div>
+<div class="space-y-6">
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h4 class="font-headline-md text-on-surface">Woda mineralna</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">5,-</span>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-1">
+<h4 class="font-headline-md text-on-surface">Słodkie</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">8,-</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Oliwy -->
+<div>
+<div class="mb-10 flex items-center gap-4">
+<span class="font-label-caps text-tertiary text-sm">OLIWY 30ml</span>
+<div class="h-[1px] flex-grow bg-tertiary/20"></div>
+</div>
+<div class="grid grid-cols-2 gap-y-4 gap-x-8">
+<div class="flex justify-between items-center text-on-surface-variant font-body-md">
+<span>Extra Virgin</span>
+<span class="text-tertiary font-bold">4,-</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md">
+<span>Czosnkowa</span>
+<span class="text-tertiary font-bold">4,-</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md">
+<span>Serowa</span>
+<span class="text-tertiary font-bold">4,-</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md">
+<span>Pikantna</span>
+<span class="text-tertiary font-bold">4,-</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md">
+<span>Truflowa</span>
+<span class="text-tertiary font-bold">4,-</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md">
+<span>Miód cytrusowy</span>
+<span class="text-tertiary font-bold">4,-</span>
+</div>
+</div>
+<div class="mt-8 pt-4 border-t border-tertiary/10 flex justify-between items-center">
+<span class="font-label-caps text-on-surface-variant text-xs">WYNOS (OPAKOWANIE)</span>
+<span class="text-tertiary font-bold">3,-</span>
+</div>
+</div>
 </div>
 </div>
 <div class="mt-24 text-center">
 <button class="inline-flex items-center gap-4 px-16 py-5 border border-tertiary/30 hover:border-tertiary text-on-surface font-label-caps transition-all duration-500 group">
-                        POBIERZ PEŁNE MENU (PDF)
-                        <span class="material-symbols-outlined group-hover:translate-y-1 transition-transform" data-icon="download">download</span>
+            ZADZWOŃ I ZAMÓW: 791 212 812
+            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="phone">phone</span>
 </button>
+</div>
+<div class="mt-24 mb-20 transition-all duration-1000 animate-fade-in-up">
+<div class="text-center mb-12">
+<span class="font-label-caps text-tertiary mb-4 block">GALERIA</span>
+<h2 class="font-display-lg text-[48px] text-on-surface">Nasza Pasja</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="overflow-hidden rounded-sm group">
+<img alt="Authentic Neapolitan pizza margherita" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 grayscale-[0.2] hover:grayscale-0" src="pizza1.jpg"/>
+</div>
+<div class="overflow-hidden rounded-sm group">
+<img alt="Artisanal pizza with prosciutto crudo" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 grayscale-[0.2] hover:grayscale-0" src="pizza2.jpg"/>
+</div>
+<div class="overflow-hidden rounded-sm group">
+<img alt="Gourmet white pizza with gorgonzola" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 grayscale-[0.2] hover:grayscale-0" src="pizza3.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-24 max-w-3xl mx-auto transition-all duration-1000 animate-fade-in-up">
+<div class="glass-card p-12 text-center relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-[48px] mb-6" data-icon="local_shipping">local_shipping</span>
+<h2 class="font-display-lg text-headline-lg md:text-display-lg text-on-surface mb-4">Dostawa do Twojego domu</h2>
+<p class="font-body-lg text-on-surface-variant mb-8 max-w-xl mx-auto">
+                Zamów telefonicznie i ciesz się smakiem Neapolu u siebie. Gorąca pizza prosto z pieca opalanego drewnem pod Twoje drzwi.
+            </p>
+<div class="inline-flex items-center gap-3 px-6 py-3 border border-tertiary/20 rounded-sm bg-tertiary/5">
+<span class="material-symbols-outlined text-tertiary text-sm">schedule</span>
+<a href="https://www.pyszne.pl/menu/perche-no-pizza-napoletana" target="_blank"><span class="font-label-caps text-tertiary text-xs tracking-widest">Zamów!</span></a>
+</div>
+</div>
+<!-- Decorative background element -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/5 rounded-full blur-[100px]"></div>
 </div>
 </div>
 </section>
@@ -333,11 +512,28 @@
                         Prawdziwa neapolitańska dusza w sercu Polski. Codziennie świeże ciasto, pasja i ogień.
                     </p>
 <div class="mt-8 flex gap-6">
-<a class="text-tertiary hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">
-<span class="material-symbols-outlined" data-icon="share">share</span>
+<a href="https://www.facebook.com/p/Perch%C3%A9-no-Kalisz-61588589395872/" target="_blank">
+<span class="material-symbols-outlined" data-icon="">
+    <svg fill="#D4AF37" width="35px" height="35px" viewBox="-6 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12.462.173v3.808h-2.265c-.079-.011-.171-.017-.264-.017-.542 0-1.036.203-1.411.538l.002-.002c-.275.384-.439.863-.439 1.381 0 .062.002.124.007.185v-.008 2.726h4.229l-.56 4.27h-3.663v10.946h-4.417v-10.947h-3.68v-4.269h3.68v-3.145c-.007-.102-.011-.222-.011-.342 0-1.478.575-2.822 1.513-3.82l-.003.003c.972-.92 2.288-1.485 3.735-1.485.09 0 .18.002.27.007h-.013c.118-.002.256-.003.395-.003 1.02 0 2.025.064 3.011.188l-.117-.012z"/></svg>
+</span>
 </a>
-<a class="text-tertiary hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">
-<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<a  href="https://www.instagram.com/percheno.kalisz/" target="_blank">
+<span class="material-symbols-outlined" data-icon="photo_library">
+<svg fill="#d4af37" width="35px" height="35px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1"><path d="M17.34,5.46h0a1.2,1.2,0,1,0,1.2,1.2A1.2,1.2,0,0,0,17.34,5.46Zm4.6,2.42a7.59,7.59,0,0,0-.46-2.43,4.94,4.94,0,0,0-1.16-1.77,4.7,4.7,0,0,0-1.77-1.15,7.3,7.3,0,0,0-2.43-.47C15.06,2,14.72,2,12,2s-3.06,0-4.12.06a7.3,7.3,0,0,0-2.43.47A4.78,4.78,0,0,0,3.68,3.68,4.7,4.7,0,0,0,2.53,5.45a7.3,7.3,0,0,0-.47,2.43C2,8.94,2,9.28,2,12s0,3.06.06,4.12a7.3,7.3,0,0,0,.47,2.43,4.7,4.7,0,0,0,1.15,1.77,4.78,4.78,0,0,0,1.77,1.15,7.3,7.3,0,0,0,2.43.47C8.94,22,9.28,22,12,22s3.06,0,4.12-.06a7.3,7.3,0,0,0,2.43-.47,4.7,4.7,0,0,0,1.77-1.15,4.85,4.85,0,0,0,1.16-1.77,7.59,7.59,0,0,0,.46-2.43c0-1.06.06-1.4.06-4.12S22,8.94,21.94,7.88ZM20.14,16a5.61,5.61,0,0,1-.34,1.86,3.06,3.06,0,0,1-.75,1.15,3.19,3.19,0,0,1-1.15.75,5.61,5.61,0,0,1-1.86.34c-1,.05-1.37.06-4,.06s-3,0-4-.06A5.73,5.73,0,0,1,6.1,19.8,3.27,3.27,0,0,1,5,19.05a3,3,0,0,1-.74-1.15A5.54,5.54,0,0,1,3.86,16c0-1-.06-1.37-.06-4s0-3,.06-4A5.54,5.54,0,0,1,4.21,6.1,3,3,0,0,1,5,5,3.14,3.14,0,0,1,6.1,4.2,5.73,5.73,0,0,1,8,3.86c1,0,1.37-.06,4-.06s3,0,4,.06a5.61,5.61,0,0,1,1.86.34A3.06,3.06,0,0,1,19.05,5,3.06,3.06,0,0,1,19.8,6.1,5.61,5.61,0,0,1,20.14,8c.05,1,.06,1.37.06,4S20.19,15,20.14,16ZM12,6.87A5.13,5.13,0,1,0,17.14,12,5.12,5.12,0,0,0,12,6.87Zm0,8.46A3.33,3.33,0,1,1,15.33,12,3.33,3.33,0,0,1,12,15.33Z"/></svg></span>
+</span>
+</a>
+<a href="https://www.tiktok.com/@perche.no.pizza" target="_blank">
+    <span>
+        <svg width="35px" height="35px" fill="#d4af37" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg"><title>TikTok icon</title><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+    </span>
+</a>
+<a href="https://maps.app.goo.gl/aSdm5qRaxJ3UXVhg8" target="_blank">
+    <span>
+        <svg fill=
+  "#d4af37" width="35px" height="35px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" d="M12.6577283,22.7532553 L12,23.3275712 L11.3422717,22.7532553 C5.81130786,17.9237218 3,13.70676 3,10 C3,4.7506636 7.09705254,1 12,1 C16.9029475,1 21,4.7506636 21,10 C21,13.70676 18.1886921,17.9237218 12.6577283,22.7532553 Z M5,10 C5,12.8492324 7.30661202,16.4335466 12,20.6634039 C16.693388,16.4335466 19,12.8492324 19,10 C19,5.8966022 15.8358849,3 12,3 C8.16411512,3 5,5.8966022 5,10 Z M12,5 C14.7614237,5 17,7.23857625 17,10 C17,12.7614237 14.7614237,15 12,15 C9.23857625,15 7,12.7614237 7,10 C7,7.23857625 9.23857625,5 12,5 Z M12,7 C10.3431458,7 9,8.34314575 9,10 C9,11.6568542 10.3431458,13 12,13 C13.6568542,13 15,11.6568542 15,10 C15,8.34314575 13.6568542,7 12,7 Z"/>
+</svg>
+    </span>
 </a>
 </div>
 </div>
@@ -346,39 +542,50 @@
 <h5 class="font-label-caps text-tertiary mb-6">RESTAURACJA</h5>
 <ul class="space-y-4 font-body-md text-on-surface-variant">
 <li class=""><a class="hover:text-primary transition-colors" href="#menu">Menu</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#">O nas</a></li>
-
-<li class=""><a class="hover:text-primary transition-colors" href="#">Kariera</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#localisation">Lokalizacja</a></li>
 </ul>
 </div>
 <div>
-<h5 class="font-label-caps text-tertiary mb-6">INFORMACJE</h5>
-<ul class="space-y-4 font-body-md text-on-surface-variant">
-<li class=""><a class="hover:text-primary transition-colors" href="#">Polityka prywatności</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#">Alergeny</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#">Regulamin</a></li>
-<li class=""><a class="hover:text-primary transition-colors" href="#">Kontakt</a></li>
 </ul>
 </div>
 </div>
 </div>
 <div class="max-w-container-max mx-auto mt-20 pt-8 border-t border-tertiary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-label-caps text-on-surface-variant/50">
-<p class="">© 2024 Perché No? Kalisz. Wood-fired perfection.</p>
+<p>© 2026 Perché No? Kalisz.</p>
 <div class="flex gap-8">
-<span class="">DESIGNED FOR FOOD LOVERS</span>
-<span class="">KALISZ, POLSKA</span>
 </div>
 </div>
 </footer>
 </main>
 <script>
+            // Tab switching logic
+        function switchTab(tabId) {
+            // Update buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('border-primary', 'text-primary');
+                btn.classList.add('border-transparent', 'text-on-surface-variant');
+            });
+            const activeBtn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+            activeBtn.classList.add('border-primary', 'text-primary');
+            activeBtn.classList.remove('border-transparent', 'text-on-surface-variant');
+
+            // Update content
+            document.querySelectorAll('[data-tab-content]').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.querySelector(`[data-tab-content="${tabId}"]`).classList.add('active');
+        }
+
         // Smooth scroll for anchors
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
             });
         });
 
@@ -397,24 +604,10 @@
         }, observerOptions);
 
         document.querySelectorAll('section > div').forEach(el => {
-            el.style.opacity = '0';
-            el.classList.add('transition-all', 'duration-1000');
+            el.classList.add('opacity-0');
             observer.observe(el);
         });
-
-        // Add custom fade-in animation styles
-        const style = document.createElement('style');
-        style.textContent = `
-            @keyframes fadeInUp {
-                from { opacity: 0; transform: translateY(30px); }
-                to { opacity: 1; transform: translateY(0); }
-            }
-            .animate-fade-in-up {
-                animation: fadeInUp 1s forwards ease-out;
-            }
-        `;
-        document.head.appendChild(style);
-    </script>
+</script>
 
 
 </body></html>
