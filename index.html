@@ -1,0 +1,420 @@
+<!DOCTYPE html><html class="dark" lang="pl" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#201f1f",
+                        "secondary-fixed-dim": "#c4c9b1",
+                        "secondary-fixed": "#e0e5cc",
+                        "on-secondary": "#2e3222",
+                        "on-surface-variant": "#dfc0b8",
+                        "secondary-container": "#444937",
+                        "tertiary": "#e9c349",
+                        "on-secondary-container": "#b3b8a1",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-bright": "#393939",
+                        "on-primary-container": "#541100",
+                        "surface-container-high": "#2a2a2a",
+                        "inverse-on-surface": "#313030",
+                        "primary-container": "#e96a46",
+                        "error-container": "#93000a",
+                        "on-tertiary": "#3c2f00",
+                        "primary": "#ffb5a0",
+                        "inverse-primary": "#a63a1a",
+                        "tertiary-fixed": "#ffe088",
+                        "on-primary-fixed": "#3b0900",
+                        "error": "#ffb4ab",
+                        "on-primary": "#601400",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#4f3e00",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "primary-fixed": "#ffdbd1",
+                        "surface-tint": "#ffb5a0",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-highest": "#353534",
+                        "surface": "#131313",
+                        "inverse-surface": "#e5e2e1",
+                        "outline-variant": "#58423c",
+                        "on-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-background": "#e5e2e1",
+                        "on-secondary-fixed": "#191d0e",
+                        "primary-fixed-dim": "#ffb5a0",
+                        "surface-variant": "#353534",
+                        "tertiary-container": "#cca830",
+                        "background": "#131313",
+                        "on-primary-fixed-variant": "#862303",
+                        "on-tertiary-fixed": "#241a00",
+                        "secondary": "#c4c9b1",
+                        "outline": "#a68b83",
+                        "on-secondary-fixed-variant": "#444937",
+                        "surface-container-lowest": "#0e0e0e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "container-max": "1200px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "headline-lg-mobile": ["Libre Caslon Text"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "label-caps": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-hover-socials {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease-in-out;
+            pointer-events: none;
+        }
+        .side-nav-group:hover .nav-hover-socials {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+        .glass-card {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(233, 195, 73, 0.1);
+        }
+        .menu-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, rgba(233, 195, 73, 0.3), transparent);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #444937;
+        }
+    </style>
+<style>
+            @keyframes fadeInUp {
+                from { opacity: 0; transform: translateY(30px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .animate-fade-in-up {
+                animation: fadeInUp 1s forwards ease-out;
+            }
+        </style></head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary/30">
+<!-- Side Navigation Shell -->
+<nav class="side-nav-group h-screen w-20 transition-all duration-500 ease-in-out fixed left-0 top-0 z-50 border-tertiary/20 flex flex-col py-gutter px-4 justify-center"><div class="flex flex-col items-center gap-8">
+<a href="#" class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">facebook</span>
+</a>
+<a href="#" class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">share</span>
+</a>
+<a href="#location" class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">location_on</span>
+</a>
+</div></nav>
+<!-- Main Content Canvas -->
+<main class="ml-20 min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-screen flex flex-col items-center justify-center overflow-hidden px-margin-mobile md:px-margin-desktop">
+<!-- Garden Background with Vignette -->
+<div class="absolute inset-0 z-0 transition-all duration-1000 animate-fade-in-up" style="opacity: 0;">
+<div class="absolute inset-0 bg-gradient-to-b from-background/20 via-background/40 to-background z-10"></div>
+<img class="w-full h-full object-cover scale-105 transition-transform duration-[10000ms] ease-out hover:scale-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC026AXdZhai769ZOGUl0Rom0WLnJb8KBnexbknCwgxfwOsZHy--oRRfsBMbrGzukcN2vfI2jqirfaUNSGxJv3SDC6VZW0laSHkos8l6PYAVQsS_cTmHXclmYhyPx1FkHZ3BO9sJBvXBoboJwpIFPNqkcH7rPKxKyq30rRnrX0UiM0a-xqmRvfk-VWPLing7_EFHIq_LgxUlP0ayGGESM33WXiK97feQ33XHLDfOvwtN_hdGsnpIgJI0TJQy4Tb5AB8PJGJSInM">
+</div>
+<div class="relative z-20 text-center max-w-3xl transition-all duration-1000 animate-fade-in-up" style="opacity: 0;">
+
+<h2 class="font-display-lg text-display-lg md:text-[80px] text-primary mb-4 animate-fade-in">Perché No?</h2>
+<div class="flex items-center justify-center gap-4 mb-8">
+<span class="h-[1px] w-12 bg-tertiary/40"></span>
+<p class="font-label-caps text-tertiary tracking-[0.3em]">PIZZA NAPOLETANA &amp; GARDEN</p>
+<span class="h-[1px] w-12 bg-tertiary/40"></span>
+</div>
+<p class="font-body-lg text-on-surface-variant mb-12 max-w-xl mx-auto leading-relaxed">
+                    Tradycyjna receptura, serce z Neapolu i spokój kaliskiego ogrodu. Odkryj smak prawdziwej pizzy wypiekanej w piecu opalanym drewnem.
+                </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<a class="px-12 py-4 bg-primary-container text-on-primary-container font-label-caps hover:bg-primary transition-all duration-300 rounded-sm" href="#menu">ZOBACZ MENU</a>
+
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce transition-all duration-1000 animate-fade-in-up hover:scale-105 hover:opacity-100" style="opacity: 0;">
+<span class="font-label-caps text-[10px] text-on-surface-variant tracking-widest mb-2">SCROLL</span>
+<span class="material-symbols-outlined text-tertiary" data-icon="expand_more">expand_more</span>
+</div>
+</section>
+<!-- Information Bento Grid -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop bg-surface-dim" id="location">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter transition-all duration-1000 animate-fade-in-up" style="opacity: 0;">
+<!-- Address Card -->
+<div class="md:col-span-7 glass-card p-12 relative group overflow-hidden">
+<div class="relative z-10">
+<span class="font-label-caps text-tertiary mb-4 block">LOKALIZACJA</span>
+<h3 class="font-headline-lg text-on-surface mb-6">Serce Kalisza</h3>
+<p class="font-body-lg text-on-surface-variant mb-8 max-w-md">
+                            Znajdziesz nas w urokliwej części miasta, gdzie nowoczesność spotyka się z historią. Nasz ogród to idealna enklawa na letnie wieczory.
+                        </p>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div>
+<p class="text-on-surface font-body-md font-bold">Kalisz, Polska</p>
+<p class="text-on-surface-variant text-sm">ul. Główna 12, 62-800 Kalisz</p>
+</div>
+</div>
+</div>
+<!-- Subtle Glow Map Background -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/5 rounded-full blur-[100px]"></div>
+</div>
+<!-- Hours Card -->
+<div class="md:col-span-5 border border-tertiary/20 p-12 flex flex-col justify-between">
+<div>
+<span class="font-label-caps text-tertiary mb-4 block">GODZINY OTWARCIA</span>
+<h3 class="font-headline-lg text-on-surface mb-8">Zapraszamy</h3>
+<ul class="space-y-4">
+<li class="flex justify-between border-b border-tertiary/10 pb-2">
+<span class="text-on-surface-variant">Poniedziałek - Czwartek</span>
+<span class="text-primary font-bold">12:00 - 22:00</span>
+</li>
+<li class="flex justify-between border-b border-tertiary/10 pb-2">
+<span class="text-on-surface-variant">Piątek - Sobota</span>
+<span class="text-primary font-bold">12:00 - 00:00</span>
+</li>
+<li class="flex justify-between border-b border-tertiary/10 pb-2">
+<span class="text-on-surface-variant">Niedziela</span>
+<span class="text-primary font-bold">13:00 - 21:00</span>
+</li>
+</ul>
+</div>
+<div class="mt-12 flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse shadow-[0_0_8px_rgba(233,195,73,0.8)]"></div>
+<p class="font-label-caps text-[11px] text-tertiary">STOLIKI DOSTĘPNE TERAZ</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Showcase -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop" id="menu">
+<div class="max-w-container-max mx-auto transition-all duration-1000 animate-fade-in-up" style="opacity: 0;">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+<div class="max-w-2xl">
+<span class="font-label-caps text-tertiary mb-4 block">IL NOSTRO MENU</span>
+<h2 class="font-display-lg text-[48px] text-on-surface">Karta Dań</h2>
+<p class="font-body-lg text-on-surface-variant mt-4">
+                            Używamy wyłącznie certyfikowanych składników: mąki typu 00, pomidorów San Marzano DOP oraz świeżej mozzarelli di bufala.
+                        </p>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-2 border-b-2 border-primary text-primary font-label-caps">PIZZA</button>
+<button class="px-6 py-2 border-b-2 border-transparent text-on-surface-variant font-label-caps hover:text-tertiary transition-colors">DRINKI</button>
+</div>
+</div>
+<!-- Menu Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-16">
+<!-- Pizza 1 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Margherita DOP</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">34 PLN</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">Pomidory San Marzano DOP, Mozzarella di Bufala, świeża bazylia, oliwa Extra Virgin.</p>
+<div class="mt-3 flex gap-2">
+<span class="px-2 py-0.5 bg-secondary-container/20 text-secondary text-[10px] font-label-caps rounded-full">VEGE</span>
+<span class="px-2 py-0.5 bg-secondary-container/20 text-secondary text-[10px] font-label-caps rounded-full">CLASSIC</span>
+</div>
+</div>
+<!-- Pizza 2 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Diavola Moderna</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">39 PLN</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">Salami Ventricina, Nduja di Spilinga, czarne oliwki, konfitura z czerwonej cebuli.</p>
+<div class="mt-3 flex gap-2">
+<span class="px-2 py-0.5 bg-primary-container/10 text-primary-container text-[10px] font-label-caps rounded-full">SPICY</span>
+</div>
+</div>
+<!-- Pizza 3 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Tartufo Bianco</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">46 PLN</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">Krem z białych trufli, Mozzarella Fior di Latte, szynka parmeńska 24-miesięczna, rukola.</p>
+<div class="mt-3 flex gap-2">
+<span class="px-2 py-0.5 bg-tertiary/10 text-tertiary text-[10px] font-label-caps rounded-full">PREMIUM</span>
+</div>
+</div>
+<!-- Pizza 4 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Pistacchio</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">44 PLN</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">Pesto pistacjowe, Mortadella Bologna, kruszone pistacje, stracciatella di bufala.</p>
+<div class="mt-3 flex gap-2">
+<span class="px-2 py-0.5 bg-secondary-container/20 text-secondary text-[10px] font-label-caps rounded-full">CHEF'S CHOICE</span>
+</div>
+</div>
+<!-- Pizza 5 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Quattro Formaggi</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">42 PLN</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">Gorgonzola Piccante, Pecorino Romano, Taleggio, Mozzarella, miód truflowy.</p>
+</div>
+<!-- Pizza 6 -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-md text-on-surface group-hover:text-primary transition-colors">Marinara Speciale</h4>
+<div class="flex-grow mx-4 menu-divider"></div>
+<span class="text-tertiary font-bold">32 PLN</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">Pomidory San Marzano, czosnek z Kalisza, oregano, anchois, kapary, oliwa czosnkowa.</p>
+</div>
+</div>
+<div class="mt-24 text-center">
+<button class="inline-flex items-center gap-4 px-16 py-5 border border-tertiary/30 hover:border-tertiary text-on-surface font-label-caps transition-all duration-500 group">
+                        POBIERZ PEŁNE MENU (PDF)
+                        <span class="material-symbols-outlined group-hover:translate-y-1 transition-transform" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-low border-t border-tertiary/30 py-20 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="max-w-xs">
+<h2 class="font-headline-md text-primary mb-4">Perché No?</h2>
+<p class="font-body-md text-on-surface-variant">
+                        Prawdziwa neapolitańska dusza w sercu Polski. Codziennie świeże ciasto, pasja i ogień.
+                    </p>
+<div class="mt-8 flex gap-6">
+<a class="text-tertiary hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+<a class="text-tertiary hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div>
+<h5 class="font-label-caps text-tertiary mb-6">RESTAURACJA</h5>
+<ul class="space-y-4 font-body-md text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors" href="#menu">Menu</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">O nas</a></li>
+
+<li class=""><a class="hover:text-primary transition-colors" href="#">Kariera</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-caps text-tertiary mb-6">INFORMACJE</h5>
+<ul class="space-y-4 font-body-md text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors" href="#">Polityka prywatności</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Alergeny</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Regulamin</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Kontakt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-20 pt-8 border-t border-tertiary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-label-caps text-on-surface-variant/50">
+<p class="">© 2024 Perché No? Kalisz. Wood-fired perfection.</p>
+<div class="flex gap-8">
+<span class="">DESIGNED FOR FOOD LOVERS</span>
+<span class="">KALISZ, POLSKA</span>
+</div>
+</div>
+</footer>
+</main>
+<script>
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.style.opacity = '0';
+            el.classList.add('transition-all', 'duration-1000');
+            observer.observe(el);
+        });
+
+        // Add custom fade-in animation styles
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeInUp {
+                from { opacity: 0; transform: translateY(30px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .animate-fade-in-up {
+                animation: fadeInUp 1s forwards ease-out;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+
+</body></html>
